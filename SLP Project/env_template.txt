@@ -1,0 +1,35 @@
+# Environment Configuration File
+# Copy this file to .env and configure your settings
+
+# Backend API URL
+BACKEND_URL=http://localhost:8000
+
+# Model Configuration
+WHISPER_MODEL_SIZE=base
+TTS_MODEL=tts_models/multilingual/multi-dataset/xtts_v2
+
+# API Keys
+# Google Gemini API Key (RECOMMENDED for natural RAG responses)
+# Get your free API key from: https://makersuite.google.com/app/apikey
+GOOGLE_API_KEY=your_gemini_api_key_here
+
+# Optional API Keys (not required for basic functionality)
+# OPENAI_API_KEY=your_openai_api_key_here
+# HUGGINGFACE_API_KEY=your_hf_key_here
+
+# Server Configuration
+BACKEND_HOST=0.0.0.0
+BACKEND_PORT=8000
+FRONTEND_PORT=8501
+
+# Logging
+LOG_LEVEL=INFO
+
+# Knowledge Base
+KB_PATH=knowledge_base
+VECTOR_STORE_PATH=knowledge_base/vector_store
+
+# Audio Settings
+MAX_AUDIO_LENGTH_SECONDS=60
+AUDIO_SAMPLE_RATE=16000
+
